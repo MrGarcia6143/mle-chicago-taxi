@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+joblib
+pandas
+google-cloud-storage
+scikit-learn
